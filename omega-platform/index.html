@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OMega | Modern Coaching Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor"></div>
+    <canvas id="particle-canvas"></canvas>
+    <div class="bg-gradient">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <header>
+        <nav class="glass">
+            <div class="logo"><span>&Omega;</span> OMEGA</div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#Courses">Courses</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="section">
+            <div class="hero-content">
+                <h1 class="reveal">Master Your <br><span class="accent">Potential.</span></h1>
+                <p class="reveal">Elite coaching for the Physics Enthusiast. Create a new more profound understanding of mathematical analysis with Omega.</p>
+                <div class="hero-btns reveal">
+                    <a href="#Courses" class="btn-sci-fi">Explore Courses</a>
+                    <a href="#" class="btn btn-outline">Our Pedagogy</a>
+                </div>
+            </div>
+            <div class="hero-omega-bg">&Omega;</div>
+        </section>
+
+        <section id="Courses" class="section">
+            <h2 class="section-title reveal">Our <span class="accent">Courses</span></h2>
+            <div class="tabs-container glass reveal">
+                <div class="tabs-header">
+                    <button class="tab-btn active" data-tab="performance">High School</button>
+                    <button class="tab-btn" data-tab="mindset">NSEP</button>
+                    <button class="tab-btn" data-tab="strategy">Problem solving sessions</button>
+                </div>
+                <div class="tabs-content">
+                    <div class="tab-pane active" id="performance">
+                        <h3 class="reveal">Performance Coaching</h3>
+                        <p><b>17 Days Bootcamp</b></p>
+                        
+                        <!-- Registration Timer -->
+                        <div class="timer-container reveal" id="registration-timer">
+                            <div class="timer-item">
+                                <span class="timer-val" id="days">0</span>
+                                <span class="timer-label">Days</span>
+                            </div>
+                            <div class="timer-item">
+                                <span class="timer-val" id="hours">0</span>
+                                <span class="timer-label">Hours</span>
+                            </div>
+                            <div class="timer-item">
+                                <span class="timer-val" id="minutes">0</span>
+                                <span class="timer-label">Mins</span>
+                            </div>
+                            <div class="timer-item">
+                                <span class="timer-val" id="seconds">0</span>
+                                <span class="timer-label">Secs</span>
+                            </div>
+                        </div>
+
+                        <ul class="feature-list">
+                            <li>CBSE Theory + Pyqs</li>
+                            <li>JEE Mains Pyqs covered</li>
+                            <li>JEE Advanced selected questions discussion</li>
+                            <li>3 Full length Tests (BOARD LEVEL)</li>
+                        </ul>
+                        <div style="margin-top: 2rem;">
+                            <button class="btn-sci-fi" id="open-modal">Join Now</button>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="mindset">
+                        <h3 class="reveal">Intensive 8 month course for NSEP only</h3>
+                        <p>Olympiad problems discussion</p>
+                        <ul class="feature-list">
+                            <li>Detailed theory and Illustrations, Pyqs discussion</li>
+                            <li>Pathfinder, Krotov, Irodov Olympiad problems discussion</li>
+                            <li>Mathematical Analysis, Calculus induced training</li>
+                        </ul>
+                    </div>
+                    <div class="tab-pane" id="strategy">
+                        <h3 class="reveal">JEE Advanced</h3>
+                        <p>1 year online classroom program</p>
+                        <ul class="feature-list">
+                            <li>Detailed theory and discussion of JEE adv pyqs</li>
+                            <li>Test series (10 FLTs 20 PTs)</li>
+                            <li>Fortnightly Revision and doubt discussion</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <h2 class="section-title">The <span class="accent">Omega</span> Way</h2>
+                    <p>We beleive in deep understanding of the subject topic and core analysis. We train students to be thinkers and not question solvers.</p>
+                </div>
+                <div class="about-card glass reveal">
+                    <div class="stat">
+                        <span class="stat-num">500+</span>
+                        <span class="stat-label">Students Transformed</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-num">10+</span>
+                        <span class="stat-label">Expert Coaches</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="glass">
+        <div class="footer-content">
+            <div class="logo"><span>&Omega;</span> OMEGA</div>
+            <p>&copy; 2026 OMega Coaching. Built for the Student.</p>
+        </div>
+    </footer>
+
+    <!-- Registration Modal -->
+    <div id="registration-modal" class="modal-overlay">
+        <div class="modal-content glass">
+            <button class="close-modal" id="close-modal">&times;</button>
+            <h2 class="section-title" style="font-size: 2rem; margin-bottom: 1rem;">Join the <span class="accent">Bootcamp</span></h2>
+            <p style="color: var(--text-dim); margin-bottom: 2rem;">Register for the 17 Days Bootcamp Performance Coaching.</p>
+            
+            <form name="bootcamp-registration" method="POST" data-netlify="true" class="registration-form" id="bootcamp-form">
+                <input type="hidden" name="form-name" value="bootcamp-registration" />
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="first-name">First Name</label>
+                        <input type="text" id="first-name" name="first-name" required placeholder="Your First Name">
+                    </div>
+                    <div class="form-group">
+                        <label for="last-name">Last Name</label>
+                        <input type="text" id="last-name" name="last-name" required placeholder="Your Last Name">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="age">Age</label>
+                        <input type="number" id="age" name="age" required placeholder="Your Age">
+                    </div>
+                    <div class="form-group">
+                        <label for="class">Class</label>
+                        <input type="text" id="class" name="class" required placeholder="Your Class">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="course">Course</label>
+                    <input type="text" id="course" name="course" value="17 Days Bootcamp" readonly class="readonly-input">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="Your Phone Number">
+                </div>
+
+                <button type="submit" class="btn-sci-fi" style="width: 100%; margin-top: 1rem;">Continue</button>
+            </form>
+
+            <div id="form-success" class="success-message" style="display: none; text-align: center;">
+                <h3 class="accent" style="font-size: 2rem; margin-bottom: 1rem;">Registration Successful!</h3>
+                <p style="color: var(--text-dim);">We'll contact you shortly with the next steps.</p>
+                <button class="btn-sci-fi" style="margin-top: 2rem;" id="success-close">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
